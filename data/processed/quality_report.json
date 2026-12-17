@@ -1,0 +1,25 @@
+{
+  "raw_rows": 181,
+  "raw_missing_by_column": {
+    "date": 0,
+    "title": 0,
+    "media_type": 0,
+    "permalink": 0,
+    "post_id": 0
+  },
+  "raw_exact_duplicates": 0,
+  "raw_repeated_post_ids": 0,
+  "input_file": "apod_2025_h1_20261217T161115_158439Z.csv",
+  "clean_rows": 181,
+  "removed_rows": 0,
+  "post_id_unique": true,
+  "first_date": "2025-01-01",
+  "last_date": "2025-06-30",
+  "missing_calendar_dates": [],
+  "media_types": {
+    "iframe": 1,
+    "image": 169,
+    "video": 11
+  },
+  "validation": "passed"
+}

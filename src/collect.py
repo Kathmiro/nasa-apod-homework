@@ -1,4 +1,4 @@
-"""Сбор сырого снимка NASA APOD. Код подготовлен с помощью ChatGPT."""
+"""Сбор сырого снимка NASA APOD."""
 
 import csv
 import time

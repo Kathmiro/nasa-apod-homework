@@ -1,5 +1,3 @@
-"""Настройки графика NASA APOD. Подготовлены с помощью ChatGPT."""
-
 CSV_PATH = "data/apod_monthly_formats.csv"
 X_COLUMN = "month"
 Y_COLUMN = "share_pct"
